@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《横浜病院規則》（1872，千葉大學附屬圖書館亥鼻分館，國書 300055913） / Yokohama byōin kisoku — Rules of Yokohama Hospital, Japan</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25418626</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「横浜病院規則」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055913">62849～23</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示殘缺或未辨，〔 〕為小字，空格約示低格與分項。保留原件的歷史用語，未加現代標點。 Each div represents an editorial zone, from right to left. See glosses.json for separate readings.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><pb n="1" facs="https://kokusho.nijl.ac.jp/biblio/300055913/canvas/0"/><div n="1">
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《横浜病院規則》（1872，千葉大學附屬圖書館亥鼻分館，國書 300055913） / Yokohama byōin kisoku — Rules of Yokohama Hospital, Japan</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25418697</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「横浜病院規則」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055913">62849～23</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示殘缺或未辨，〔 〕為小字，空格約示低格與分項。保留原件的歷史用語，未加現代標點。 Each div represents an editorial zone, from right to left. See glosses.json for separate readings.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><pb n="1" facs="https://kokusho.nijl.ac.jp/biblio/300055913/canvas/0"/><div n="1">
 <ab xml:id="T1-01" type="column" n="1">横<unclear>濵</unclear>病院規則</ab>
-<ab xml:id="T1-02" type="column" n="2">院内ヲ内外兩局ニ分ツ内局ハ二楷三楷ヲ用ヒテ療治スベキ患者ヲ寄留</ab>
+<ab xml:id="T1-02" type="column" n="2">院内ヲ内外㒳局ニ分ツ内局ハ二楷三楷ヲ用ヒテ療治スベキ患者ヲ寄留</ab>
 <ab xml:id="T1-03" type="column" n="3">セシム外局ハ樓下ノ室ヲ用ユ</ab>
 <ab xml:id="T1-04" type="column" n="4">　　　内局ヲ又三等ニ分チ入院ノ價ヲ定ムルヿ左ノ如シ</ab>
 <ab xml:id="T1-05" type="column" n="5">上等　　一人ニ付一日藥價トモ金一両ヅヽニテ病者一人ニ一室ヲク</ab>
@@ -18,9 +18,9 @@
 <div n="3">
 <ab xml:id="T3-01" type="column" n="1">　　　外局</ab>
 <ab xml:id="T3-02" type="column" n="2">外局ハ外来病者ヲ診察スルノ局ニシテ診察ノトキ金二分二度メヨリ金一分ツヽニシテ</ab>
-<ab xml:id="T3-03" type="column" n="3">委任医師ノ取扱<unclear>タ</unclear>ルベシ尤藥價トシテ聊ノ金ヲ出スヘ<unclear>ン</unclear></ab>
+<ab xml:id="T3-03" type="column" n="3">委任医師ノ取扱<unclear>タ</unclear>ルベシ尤藥價トシテ聊ノ金ヲ出スヘ<unclear>シ</unclear></ab>
 <ab xml:id="T3-04" type="column" n="4">貧民ハ藥價診察料ニ及ハズ</ab>
-<ab xml:id="T3-05" type="column" n="5">土曜日毎ニ午後一時ヨリ四時マデ入院者ノ親戚明友来訪ヲ許ス又何人ニテモ院</ab>
+<ab xml:id="T3-05" type="column" n="5">土曜日毎ニ午後一時ヨリ四時マデ入院者ノ親戚<unclear>明</unclear>友来訪ヲ許ス又何人ニテモ院</ab>
 <ab xml:id="T3-06" type="column" n="6">内一見致シ度者ハ来テ案内ヲ乞フベシ</ab>
 <ab xml:id="T3-07" type="column" n="7">　　セメンズ診察　朝第八時ヨリ十時マデ　日曜日休日</ab>
 </div>
@@ -32,13 +32,13 @@
 <ab xml:id="T4-05" type="column" n="5">坪内文哉</ab>
 <ab xml:id="T4-06" type="column" n="6">秦　　鼎</ab>
 <ab xml:id="T4-07" type="column" n="7">國井周齋</ab>
-<ab xml:id="T4-08" type="column" n="8">德永周亭</ab>
+<ab xml:id="T4-08" type="column" n="8">徳永周亭</ab>
 <ab xml:id="T4-09" type="column" n="9">宮嶋謙齋</ab>
 <ab xml:id="T4-10" type="column" n="10">近藤　薫</ab>
-<ab xml:id="T4-11" type="column" n="11"><unclear>萩</unclear>原<unclear>羔</unclear>三</ab>
+<ab xml:id="T4-11" type="column" n="11">萩原<unclear>羔</unclear>三</ab>
 <ab xml:id="T4-12" type="column" n="12">山田文友</ab>
-<ab xml:id="T4-13" type="column" n="13">芳山則<unclear>隱</unclear></ab>
-<ab xml:id="T4-14" type="column" n="14">浅岡<unclear>琳</unclear>齋</ab>
+<ab xml:id="T4-13" type="column" n="13">芳山則<unclear>隠</unclear></ab>
+<ab xml:id="T4-14" type="column" n="14">淺岡<unclear>琳</unclear>齋</ab>
 <ab xml:id="T4-15" type="column" n="15">渡邊<unclear>顕</unclear>哉</ab>
 <ab xml:id="T4-16" type="column" n="16">永田昭朗</ab>
 <ab xml:id="T4-17" type="column" n="17">浦井宗一</ab>
