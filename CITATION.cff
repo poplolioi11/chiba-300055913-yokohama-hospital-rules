@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《横浜病院規則》（1872，千葉大學附屬圖書館亥鼻分館，國書 300055913） / Yokohama byōin kisoku — Rules of Yokohama Hospital, Japan",
+  "doi": "10.5281/zenodo.25418626",
+  "version": "0.1.0",
+  "date-released": "2026-12-19",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "醫院史",
+    "History of hospitals",
+    "住院制度",
+    "Hospital admission",
+    "醫療費用",
+    "Health care costs",
+    "貧民救濟",
+    "Poor relief",
+    "醫療慈善",
+    "Medical charity",
+    "門診",
+    "Outpatient care",
+    "探病規定",
+    "Visiting rules",
+    "醫院管理",
+    "Hospital administration",
+    "醫師名錄",
+    "Medical directories",
+    "明治時代",
+    "Meiji Japan",
+    "橫濱",
+    "Yokohama",
+    "振假名",
+    "Furigana"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055913-yokohama-hospital-rules",
+  "license": "CC-BY-4.0"
+}
